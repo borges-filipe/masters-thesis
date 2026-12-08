@@ -1,6 +1,6 @@
 # On Detecting Hallucinations in Vision-Language Model Generated Captions for Remote Sensing Imagery
 
-This repository contains the code necessary to reproduce the experiments performed in the Master Thesis 'On Detecting Hallucinations in Vision-Language Model Generated Captions for Remote Sensing Imagery'. 
+This repository contains the Master Thesis 'On Detecting Hallucinations in Vision-Language Model Generated Captions for Remote Sensing Imagery' and the code necessary to reproduce the experiments performed. 
 
 ## Reproducing the experiments
 
